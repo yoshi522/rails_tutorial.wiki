@@ -61,3 +61,5 @@ GET	      /users/1/edit	edit	 id=1のユーザーを編集するページ
 PATCH	      /users/1	        update	 id=1のユーザーを更新するアクション
 DELETE	      /users/1	        destroy	 id=1のユーザーを削除するアクション
 ```
+
+index アクションに関して、user というモデルがどうやって view までたどり着くのかをもう一度復習してみましょう。
