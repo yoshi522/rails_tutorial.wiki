@@ -45,3 +45,19 @@ Rails.application.routes.draw do
   root 'users#index'
 end
 ```
+
+
+#### Controller
+さて、`user_controller.rb` をみるといろいろなアクションが書かれています。  
+どのアクションがどんな機能を持っているのかを復習しましょう。  
+
+```
+HTTPリクエスト	URL	        アクション	 用途
+GET	      /users	        index	 すべてのユーザーを一覧するページ
+GET	      /users/1	        show	 id=1のユーザーを表示するページ
+GET	      /users/new	new	 新規ユーザーを作成するページ
+POST	      /users	        create	 ユーザーを作成するアクション
+GET	      /users/1/edit	edit	 id=1のユーザーを編集するページ
+PATCH	      /users/1	        update	 id=1のユーザーを更新するアクション
+DELETE	      /users/1	        destroy	 id=1のユーザーを削除するアクション
+```
